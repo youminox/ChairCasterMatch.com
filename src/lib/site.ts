@@ -8,7 +8,7 @@ export const ITEMS_PER_HUB_PAGE = 40;
 export const MAX_PROJECT_IMAGES = 20;
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   location: "Lima, Peru",
   email: "info@charlielingan.com",
 };

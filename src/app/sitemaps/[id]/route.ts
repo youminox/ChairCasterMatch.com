@@ -44,6 +44,7 @@ export async function GET(
       "/",
       "/guides/",
       "/about/",
+      "/carlos-eden-lingan-borja/",
       "/contact/",
       "/affiliate-disclosure/",
       "/privacy-policy/",

@@ -16,7 +16,7 @@ export default function Footer() {
               comparisons, and exact seat-height delta calculators.
             </p>
             <p className="mt-3 text-[11px] text-slate-400">
-              Operated by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}) ·{" "}
+              Editorial &amp; Legal Contact:{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="text-[#38bdf8] hover:underline">
                 {LEGAL_OWNER.email}
               </a>
@@ -99,8 +99,15 @@ export default function Footer() {
             advertising programs designed to provide a means for sites to earn advertising fees by
             advertising and linking to Amazon.com and Amazon.es.
           </p>
-          <p className="mt-2">
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Owned by {LEGAL_OWNER.name}, {LEGAL_OWNER.location}. All rights reserved.
+          <p className="mt-2 text-slate-300">
+            © {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#fbbf24]/80 underline-offset-4 transition-colors hover:text-[#fbbf24]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . All rights reserved.
           </p>
         </div>
       </div>
